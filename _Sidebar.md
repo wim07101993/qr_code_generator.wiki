@@ -4,6 +4,7 @@
 
 ## App usage TODO
 
+- [Home of the wiki](https://github.com/wim07101993/qr_code_generator/wiki)
 - [Text QR-code](https://github.com/wim07101993/qr_code_generator/wiki/Text-QR-code)
 
 ## Contributing TODO
