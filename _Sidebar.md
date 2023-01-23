@@ -2,5 +2,6 @@
 
 # QR-code generator
 
-- [App usage]() TODO
-- [Contributing]() TODO
+## App usage TODO
+
+## Contributing TODO
